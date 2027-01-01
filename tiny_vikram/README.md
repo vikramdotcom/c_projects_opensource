@@ -55,7 +55,7 @@ Any static host works. Upload the folder as it is and keep the structure.
 | `js/lib/` | Three.js r180 (MIT licence) |
 
 Quick tuning: enemy health and damage are in `FOES` (`foes.js`), bosses in `BOSSES` (`bosses.js`), player moves in `FIST` (`player.js`).
-
+https://vikramdotcom.github.io/c_projects_opensource/tiny_vikram/
 ## Good to know
 
 - Progress is saved in the browser, separately for each site address. Your claude.ai save does not carry over.
