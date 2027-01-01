@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tiny Titan – Rise of the Underdog</title>
+<meta name="claude:search" content="Tiny Titan is a playable 3D action-fighting game in the browser. A bearded hero in a white tee, shrunk to the size of a thumb, fights toy soldiers, insects and robots across a giant bedroom, kitchen, desk and garden. Ten levels with bosses, combos, parries, special powers, survival, boss rush, training and two-player modes. Third-person brawler, beat 'em up, platformer.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@500;700;900&family=Saira:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"./js/lib/three.module.min.js"}}</script>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<canvas id="ov"></canvas>
+<div id="hud" hidden>
+  <div id="vit"><div class="bar hp"><i class="lag"></i><i class="v"></i></div><div class="bar st"><i class="v"></i></div><p><b id="lvl"></b><span id="coin"></span></p></div>
+  <div id="vit2" hidden><div class="bar hp"><i class="lag"></i><i class="v"></i></div><div class="bar st"><i class="v"></i></div><p></p></div>
+  <div id="obj"></div>
+  <button id="pz" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button>
+  <div id="bossb" hidden><h3></h3><div class="bar"><i class="lag"></i><i class="v"></i><s style="left:32%"></s><s style="left:66%"></s></div><p></p></div>
+  <div id="combo"><b></b><span></span></div>
+  <div id="abil"><div class="ring pw"><svg viewBox="0 0 24 24"></svg><em>R</em></div><div class="ring ul"><svg viewBox="0 0 24 24"><path d="M12 2v6M12 16v6M2 12h6M16 12h6M5 5l4 4M15 15l4 4M19 5l-4 4M9 15l-4 4"/></svg><em>F</em></div></div>
+  <div id="call"></div><div id="hint"></div>
+</div>
+<div id="touch" hidden>
+  <div id="stick"><i></i></div>
+  <button data-a="light" class="t1">Light</button><button data-a="heavy" class="t2">Heavy</button><button data-a="jump" class="t3">Jump</button><button data-a="dodge" class="t4">Dodge</button><button data-a="block" class="t5">Block</button><button data-a="use" class="t6">Grab</button><button data-a="power" class="t7"><svg viewBox="0 0 24 24"></svg></button><button data-a="ult" class="t8"><svg viewBox="0 0 24 24"><path d="M12 2v6M12 16v6M2 12h6M16 12h6M5 5l4 4M15 15l4 4M19 5l-4 4M9 15l-4 4"/></svg></button><button data-a="swap" class="t9" aria-label="Next ability"><svg viewBox="0 0 24 24"><path d="M4 8h13l-4-4M20 16H7l4 4"/></svg></button>
+</div>
+<div id="lb"><i></i><i></i></div>
+<div id="card"></div>
+<main id="scr"></main>
+<div id="toasts" aria-live="polite"></div>
+<div id="load"><h1>Tiny Titan</h1><div class="bar"><i class="v"></i></div><p>Finding your shoes</p></div>
+<script type="module" src="js/game.js"></script>
+</body>
+</html>
